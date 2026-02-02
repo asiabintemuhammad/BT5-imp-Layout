@@ -1,0 +1,18 @@
+.header, .hero,.body,.bar,.footer{
+	background-color: lightskyblue;
+	margin-bottom: 10px;
+}
+.box{
+	margin: 10px 0;
+	min-height: 80px;
+	background-color:#0047AB ;
+	font-size: 20px;
+	color: white;
+
+}
+.red{
+	background-color:#088F8F;
+}
+.five{
+	background-color:steelblue;
+}
